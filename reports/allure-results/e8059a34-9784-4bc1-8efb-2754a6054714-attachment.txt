@@ -1,0 +1,24 @@
+[INFO 2025-08-29 10:19:24] Teste log before
+[INFO 2025-08-29 10:19:24] payload:
+    {
+     "nome": true,
+     "autor": "Fulano",
+     "dataPublicacao": "2025-08-19",
+     "qtdePaginas": 200
+    }
+[INFO 2025-08-29 10:19:25] POST
+[INFO 2025-08-29 10:19:25] URL: http://132.145.174.237:3000/livros
+[INFO 2025-08-29 10:19:25] Response:
+    {
+     "id": 3228,
+     "nome": "true",
+     "autor": "Fulano",
+     "data_publicacao": "2025-08-19T00:00:00.000Z",
+     "qtde_paginas": 200,
+     "created_on": "2025-08-29T13:19:25.604Z",
+     "update_at": null
+    }
+[INFO 2025-08-29 10:19:25] Status code Esperado: 400
+[INFO 2025-08-29 10:19:25] Status code Recebido: 201
+[ERROR 2025-08-29 10:19:25] Codes Divergentes
+[INFO 2025-08-29 10:19:25] Teste log after

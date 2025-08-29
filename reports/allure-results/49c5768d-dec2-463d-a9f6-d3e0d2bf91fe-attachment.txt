@@ -1,0 +1,17 @@
+[INFO 2025-08-29 10:20:01] Teste log before
+[INFO 2025-08-29 10:20:01] payload:
+    {
+     "nome": "Test Playwright + Python",
+     "autor": "Fulano",
+     "dataPublicacao": "2025-08-19",
+     "qtdePaginas": -1
+    }
+[INFO 2025-08-29 10:20:02] POST
+[INFO 2025-08-29 10:20:02] URL: http://132.145.174.237:3000/livros
+[INFO 2025-08-29 10:20:02] Response:
+    {
+     "error": "Quantidade de paginas do livro deve ser maior que 0"
+    }
+[INFO 2025-08-29 10:20:02] Status code Esperado: 400
+[INFO 2025-08-29 10:20:02] Status code Recebido: 400
+[INFO 2025-08-29 10:20:02] Teste log after

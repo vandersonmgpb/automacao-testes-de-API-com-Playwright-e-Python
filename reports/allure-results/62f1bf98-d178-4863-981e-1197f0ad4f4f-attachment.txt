@@ -1,0 +1,17 @@
+[INFO 2025-08-29 10:19:28] Teste log before
+[INFO 2025-08-29 10:19:28] payload:
+    {
+     "nome": [],
+     "autor": "Fulano",
+     "dataPublicacao": "2025-08-19",
+     "qtdePaginas": 200
+    }
+[INFO 2025-08-29 10:19:29] POST
+[INFO 2025-08-29 10:19:29] URL: http://132.145.174.237:3000/livros
+[INFO 2025-08-29 10:19:29] Response:
+    {
+     "error": "Nome do livro não pode ser em branco ou nulo"
+    }
+[INFO 2025-08-29 10:19:29] Status code Esperado: 400
+[INFO 2025-08-29 10:19:29] Status code Recebido: 400
+[INFO 2025-08-29 10:19:29] Teste log after

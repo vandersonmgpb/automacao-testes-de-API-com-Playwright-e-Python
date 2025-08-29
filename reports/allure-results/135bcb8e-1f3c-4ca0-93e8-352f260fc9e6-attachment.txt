@@ -1,0 +1,2 @@
+[INFO 2025-08-29 10:20:10] Teste log before
+[INFO 2025-08-29 10:20:11] Teste log after

@@ -1,0 +1,10 @@
+[INFO 2025-08-29 10:18:47] Teste log before
+[INFO 2025-08-29 10:18:48] GET
+[INFO 2025-08-29 10:18:48] URL: http://132.145.174.237:3000/livros/orpqfynkhgrxgvgchxlvmtjgalgnjluofvktoldpdolftgzfcebvuwqlwdfngfgtykeacynrddmiurzkrwnbgnrdprmiqstoiiilitvnxfveutwbfiwftoiznslnfkjnzkrmzkxmtrdpxqfsnhdaapkikhvvxcazjejtkbagttsmalzxyqgtizxhyogmtxrdosojgxvvxziahasirvjitevhvvfrjhbiivoylirnosrbocoglwduktwcjactgibx
+[INFO 2025-08-29 10:18:48] Response:
+    {
+     "error": "ID do livro deve ser um número"
+    }
+[INFO 2025-08-29 10:18:48] Status code Esperado: 400
+[INFO 2025-08-29 10:18:48] Status code Recebido: 400
+[INFO 2025-08-29 10:18:48] Teste log after

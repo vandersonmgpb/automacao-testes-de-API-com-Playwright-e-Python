@@ -1,0 +1,24 @@
+[INFO 2025-08-29 10:19:31] Teste log before
+[INFO 2025-08-29 10:19:31] payload:
+    {
+     "nome": "Test Playwright + Python",
+     "autor": 123,
+     "dataPublicacao": "2025-08-19",
+     "qtdePaginas": 200
+    }
+[INFO 2025-08-29 10:19:32] POST
+[INFO 2025-08-29 10:19:32] URL: http://132.145.174.237:3000/livros
+[INFO 2025-08-29 10:19:32] Response:
+    {
+     "id": 3233,
+     "nome": "Test Playwright + Python",
+     "autor": "123",
+     "data_publicacao": "2025-08-19T00:00:00.000Z",
+     "qtde_paginas": 200,
+     "created_on": "2025-08-29T13:19:32.377Z",
+     "update_at": null
+    }
+[INFO 2025-08-29 10:19:32] Status code Esperado: 400
+[INFO 2025-08-29 10:19:32] Status code Recebido: 201
+[ERROR 2025-08-29 10:19:32] Codes Divergentes
+[INFO 2025-08-29 10:19:32] Teste log after

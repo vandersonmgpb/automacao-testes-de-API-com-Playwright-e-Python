@@ -1,0 +1,17 @@
+[INFO 2025-08-29 10:19:55] Teste log before
+[INFO 2025-08-29 10:19:55] payload:
+    {
+     "nome": "Test Playwright + Python",
+     "autor": "Fulano",
+     "dataPublicacao": "2023/02/25",
+     "qtdePaginas": 200
+    }
+[INFO 2025-08-29 10:19:56] POST
+[INFO 2025-08-29 10:19:56] URL: http://132.145.174.237:3000/livros
+[INFO 2025-08-29 10:19:56] Response:
+    {
+     "error": "Data da publicação do livro deve ser válida"
+    }
+[INFO 2025-08-29 10:19:56] Status code Esperado: 400
+[INFO 2025-08-29 10:19:56] Status code Recebido: 400
+[INFO 2025-08-29 10:19:56] Teste log after

@@ -1,0 +1,12 @@
+[INFO 2025-08-29 10:19:04] Teste log before
+[INFO 2025-08-29 10:19:04] payload:
+    "[]"
+[INFO 2025-08-29 10:19:05] POST
+[INFO 2025-08-29 10:19:05] URL: http://132.145.174.237:3000/livros
+[INFO 2025-08-29 10:19:05] Response:
+    {
+     "error": "Nome do livro não pode ser em branco ou nulo"
+    }
+[INFO 2025-08-29 10:19:05] Status code Esperado: 400
+[INFO 2025-08-29 10:19:05] Status code Recebido: 400
+[INFO 2025-08-29 10:19:05] Teste log after

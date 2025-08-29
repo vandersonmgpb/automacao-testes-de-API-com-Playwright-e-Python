@@ -1,0 +1,17 @@
+[INFO 2025-08-29 10:19:33] Teste log before
+[INFO 2025-08-29 10:19:33] payload:
+    {
+     "nome": "Test Playwright + Python",
+     "autor": null,
+     "dataPublicacao": "2025-08-19",
+     "qtdePaginas": 200
+    }
+[INFO 2025-08-29 10:19:34] POST
+[INFO 2025-08-29 10:19:34] URL: http://132.145.174.237:3000/livros
+[INFO 2025-08-29 10:19:34] Response:
+    {
+     "error": "Autor do livro não pode ser em branco ou nulo"
+    }
+[INFO 2025-08-29 10:19:34] Status code Esperado: 400
+[INFO 2025-08-29 10:19:34] Status code Recebido: 400
+[INFO 2025-08-29 10:19:34] Teste log after

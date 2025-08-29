@@ -1,0 +1,3 @@
+[tools.pytest.ini_options]
+addopts = "-v -- alluredir=/Users/Vanderson/Documents/projetos-2025/udemy/test-playwright-python/reports/allure-results --clean-alluredir"
+filterwarnings = ['ignore::UserWarning']

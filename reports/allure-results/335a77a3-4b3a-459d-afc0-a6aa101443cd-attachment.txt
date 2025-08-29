@@ -1,0 +1,10 @@
+[INFO 2025-08-29 10:18:50] Teste log before
+[INFO 2025-08-29 10:18:54] GET
+[INFO 2025-08-29 10:18:54] URL: http://132.145.174.237:3000/livros/[]
+[INFO 2025-08-29 10:18:54] Response:
+    {
+     "error": "ID do livro deve ser um número"
+    }
+[INFO 2025-08-29 10:18:54] Status code Esperado: 400
+[INFO 2025-08-29 10:18:54] Status code Recebido: 400
+[INFO 2025-08-29 10:18:54] Teste log after

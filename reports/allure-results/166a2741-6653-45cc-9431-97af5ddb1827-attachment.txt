@@ -1,0 +1,9 @@
+[INFO 2025-08-29 10:18:39] Teste log before
+[INFO 2025-08-29 10:18:41] GET
+[INFO 2025-08-29 10:18:41] URL: http://132.145.174.237:3000/livros/123.0
+[INFO 2025-08-29 10:18:41] Response:
+    []
+[INFO 2025-08-29 10:18:41] Status code Esperado: 400
+[INFO 2025-08-29 10:18:41] Status code Recebido: 200
+[ERROR 2025-08-29 10:18:41] Codes Divergentes
+[INFO 2025-08-29 10:18:41] Teste log after

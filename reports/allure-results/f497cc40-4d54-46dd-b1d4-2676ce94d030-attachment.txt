@@ -1,0 +1,25 @@
+[INFO 2025-08-29 10:18:57] Teste log before all
+[INFO 2025-08-29 10:18:57] Teste log before
+[INFO 2025-08-29 10:18:57] payload:
+    {
+     "nome": "Test Playwright + Python",
+     "autor": "Fulano",
+     "dataPublicacao": "2025-08-19",
+     "qtdePaginas": 200
+    }
+[INFO 2025-08-29 10:18:58] POST
+[INFO 2025-08-29 10:18:58] URL: http://132.145.174.237:3000/livros
+[INFO 2025-08-29 10:18:58] Response:
+    {
+     "id": 3222,
+     "nome": "Test Playwright + Python",
+     "autor": "Fulano",
+     "data_publicacao": "2025-08-19T00:00:00.000Z",
+     "qtde_paginas": 200,
+     "created_on": "2025-08-29T13:18:58.346Z",
+     "update_at": null
+    }
+[INFO 2025-08-29 10:18:58] Status code Esperado: 201
+[INFO 2025-08-29 10:18:58] Status code Recebido: 201
+[INFO 2025-08-29 10:18:58] Contrato validado com sucesso
+[INFO 2025-08-29 10:18:58] Teste log after

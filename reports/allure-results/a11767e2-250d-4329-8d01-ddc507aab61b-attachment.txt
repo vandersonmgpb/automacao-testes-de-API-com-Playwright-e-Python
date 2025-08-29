@@ -1,0 +1,19 @@
+[INFO 2025-08-29 10:18:27] Teste log before
+[INFO 2025-08-29 10:18:30] GET
+[INFO 2025-08-29 10:18:30] URL: http://132.145.174.237:3000/livros/18
+[INFO 2025-08-29 10:18:30] Response:
+    [
+     {
+      "id": 18,
+      "nome": "Test Playwright + Python",
+      "autor": "Victor",
+      "data_publicacao": "2024-03-10T00:00:00.000Z",
+      "qtde_paginas": 200,
+      "created_on": "2024-03-21T23:38:33.869Z",
+      "update_at": null
+     }
+    ]
+[INFO 2025-08-29 10:18:30] Status code Esperado: 200
+[INFO 2025-08-29 10:18:30] Status code Recebido: 200
+[INFO 2025-08-29 10:18:30] Contrato validado com sucesso
+[INFO 2025-08-29 10:18:30] Teste log after
